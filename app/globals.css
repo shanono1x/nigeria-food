@@ -677,3 +677,105 @@ button.checkout-button:hover {
     width: 100%;
   }
 }
+
+/* MOBILE RESPONSIVE FIX */
+@media (max-width: 768px) {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px 12px;
+  }
+
+  header {
+    width: 100%;
+    padding: 15px 10px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  main > section:first-of-type {
+    width: 100%;
+    padding: 65px 15px;
+    border-radius: 0 0 25px 25px;
+  }
+
+  main > section:first-of-type h2 {
+    font-size: 34px;
+  }
+
+  section:first-of-type p {
+    font-size: 16px;
+  }
+
+  #restaurants {
+    width: 100%;
+    margin: 35px auto;
+    padding: 20px 0;
+  }
+
+  .restaurant-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .restaurant-grid > div,
+  .restaurant-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  #foods {
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  #foods h2,
+  section#foods h2.foods-title {
+    font-size: 30px !important;
+    text-align: center !important;
+  }
+
+  .food-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .food-grid > div {
+    width: 100%;
+    margin: 0;
+  }
+
+  .food-grid img {
+    height: 220px;
+  }
+
+  #cart {
+    width: 100%;
+    padding: 20px 12px;
+  }
+}
