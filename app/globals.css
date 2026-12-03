@@ -547,235 +547,30 @@ button.checkout-button:hover {
   margin-bottom: 25px;
 }
 
-/* MOBILE RESPONSIVE DESIGN */
-@media (max-width: 768px) {
-
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    overflow-x: hidden;
-  }
-
-  main {
-    width: 100%;
-    padding: 20px 12px;
-  }
-
-  header {
-    position: sticky;
-    padding: 15px 12px;
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  header h1 {
-    font-size: 25px;
-    text-align: center;
-  }
-
-  nav {
-    width: 100%;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-  }
-
-  nav a {
-    font-size: 16px;
-  }
-
-  main > section:first-of-type {
-    padding: 65px 18px;
-    border-radius: 0 0 25px 25px;
-  }
-
-  main > section:first-of-type h2 {
-    font-size: 34px;
-    line-height: 1.15;
-  }
-
-  section:first-of-type p {
-    font-size: 16px;
-  }
-
-  section:first-of-type input {
-    width: 100%;
-    font-size: 15px;
-  }
-
+/* MOBILE RESPONSIVE LAYOUT */
+@media (max-width: 1000px) {
   #restaurants {
-    padding: 25px 10px;
-    margin: 30px auto;
-  }
-
-  .restaurant-grid {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .restaurant-card {
     width: 100%;
-    margin: 0;
-  }
-
-  #foods {
-    padding: 20px 0;
-  }
-
-  #foods h2,
-  section#foods h2.foods-title {
-    font-size: 30px !important;
-    text-align: center !important;
-  }
-
-  .food-grid {
-    grid-template-columns: 1fr;
-    width: 100%;
-    gap: 20px;
-  }
-
-  .food-grid > div {
-    width: 100%;
-    padding: 18px;
-  }
-
-  .food-grid img {
-    height: 220px;
-  }
-
-  .food-grid > div h3 {
-    font-size: 23px;
-  }
-
-  .food-grid > div button {
-    width: 100%;
-    padding: 14px;
-  }
-
-  #cart {
-    width: 100%;
-    padding: 22px 15px;
-  }
-
-  #cart > div > div {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  #cart h3 {
-    text-align: center;
-  }
-
-  #cart + section {
     padding: 20px 10px;
   }
 
-  #cart + section input,
-  #cart + section textarea {
-    width: 100%;
-  }
-}
-
-/* MOBILE RESPONSIVE FIX */
-@media (max-width: 768px) {
-  * {
-    box-sizing: border-box;
+  #restaurants .restaurant-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    gap: 18px !important;
   }
 
-  html,
-  body {
-    width: 100%;
-    overflow-x: hidden;
-  }
-
-  main {
-    width: 100%;
-    max-width: 100%;
-    padding: 15px 12px;
-  }
-
-  header {
-    width: 100%;
-    padding: 15px 10px;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  header h1 {
-    font-size: 25px;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-  }
-
-  main > section:first-of-type {
-    width: 100%;
-    padding: 65px 15px;
-    border-radius: 0 0 25px 25px;
-  }
-
-  main > section:first-of-type h2 {
-    font-size: 34px;
-  }
-
-  section:first-of-type p {
-    font-size: 16px;
-  }
-
-  #restaurants {
-    width: 100%;
-    margin: 35px auto;
-    padding: 20px 0;
-  }
-
-  .restaurant-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    width: 100%;
-    gap: 18px;
-  }
-
-  .restaurant-grid > div,
-  .restaurant-card {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-  }
-
-  #foods {
-    width: 100%;
-    padding: 20px 0;
-  }
-
-  #foods h2,
-  section#foods h2.foods-title {
-    font-size: 30px !important;
-    text-align: center !important;
+  #restaurants .restaurant-grid .restaurant-card {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
   }
 
   .food-grid {
-    display: grid;
     grid-template-columns: 1fr;
-    width: 100%;
-    gap: 20px;
-  }
-
-  .food-grid > div {
-    width: 100%;
-    margin: 0;
-  }
-
-  .food-grid img {
-    height: 220px;
-  }
-
-  #cart {
-    width: 100%;
-    padding: 20px 12px;
   }
 }

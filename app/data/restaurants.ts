@@ -61,7 +61,7 @@ export const restaurants: Restaurant[] = [
                 id: "taste-pepper-chicken",
                 name: "Pepper Chicken",
                 price: 4000,
-                description: "Tender chicken cooked with a rich pepper sauce.",
+                description: "Tender chicken cooked with a npm rich pepper sauce.",
                 available: true,
             },
         ],

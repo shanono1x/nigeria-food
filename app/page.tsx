@@ -174,30 +174,30 @@ export default function Home() {
       </section>
 
       <section id="restaurants">
-        <h2>Choose a Restaurant</h2>
+  <h2>Choose a Restaurant</h2>
 
-        <div className="restaurant-grid">
-          {restaurants.map((restaurant) => (
-            <div
-              className="restaurant-card"
-              key={restaurant.id}
-              onClick={() => setSelectedRestaurant(restaurant.name)}
-            >
-              <h3>{restaurant.name}</h3>
-              <p>{restaurant.location}</p>
+  <div className="restaurant-grid">
+    {restaurants.map((restaurant) => (
+      <div
+        className="restaurant-card"
+        key={restaurant.id}
+        onClick={() => setSelectedRestaurant(restaurant.name)}
+      >
+        <h3>{restaurant.name}</h3>
+        <p>{restaurant.location}</p>
 
-              <button
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setSelectedRestaurant(restaurant.name);
-                }}
-              >
-                View Menu
-              </button>
-            </div>
-          ))}
-        </div>
-      </section>
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            setSelectedRestaurant(restaurant.name);
+          }}
+        >
+          View Menu
+        </button>
+      </div>
+    ))}
+  </div>
+</section>
 
       <div className="shop-layout">
 
